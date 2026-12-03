@@ -175,13 +175,13 @@ body::before{
   content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:
     linear-gradient(rgba(10,14,23,.45),rgba(10,14,23,.45)),
-    url('Imagen/fondo.jpg?v=1796312595650') center/cover no-repeat;
+    url('Imagen/fondo.jpg?v=1796313256464') center/cover no-repeat;
 }
 /* Portada: se ve 2 s y se desvanece */
 #splash,#splash.espacial{background:transparent}
 body::after{
   content:"";position:fixed;inset:0;z-index:9998;pointer-events:none;
-  background:linear-gradient(rgba(10,14,23,.30),rgba(10,14,23,.55)),url('Imagen/fondo.jpg?v=1796312595650') center/cover no-repeat,#0A0E17;
+  background:linear-gradient(rgba(10,14,23,.30),rgba(10,14,23,.55)),url('Imagen/fondo.jpg?v=1796313256464') center/cover no-repeat,#0A0E17;
   animation:salirIntro .5s ease 2s forwards;
 }
 @keyframes salirIntro{to{opacity:0;visibility:hidden}}
@@ -802,6 +802,7 @@ var CONSTRUCCION = {
   function avisar(){
     var d = document.createElement('div');
 d.textContent = 'Artesanias maya kaua yucatan webapp: para volver a la pantalla normal, desliza desde la orilla y toca Atrás';
+    d.style.cssText = 'position:fixed;left:16px;right:16px;bottom:90px;z-index:99998;background:#000;color:#fff;padding:12px;border-radius:12px;text-align:center;font-size:14px';
  document.body.appendChild(d);
     setTimeout(function(){ d.remove(); }, 4000);
   }
