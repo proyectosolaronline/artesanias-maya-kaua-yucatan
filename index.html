@@ -175,13 +175,13 @@ body::before{
   content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:
     linear-gradient(rgba(10,14,23,.45),rgba(10,14,23,.45)),
-    url('Imagen/fondo.jpg?v=1796740708346') center/cover no-repeat;
+    url('Imagen/fondo.jpg?v=1797903183860') center/cover no-repeat;
 }
 /* Portada: se ve 2 s y se desvanece */
 #splash,#splash.espacial{background:transparent}
 body::after{
   content:"";position:fixed;inset:0;z-index:9998;pointer-events:none;
-  background:linear-gradient(rgba(10,14,23,.30),rgba(10,14,23,.55)),url('Imagen/fondo.jpg?v=1796740708346') center/cover no-repeat,#0A0E17;
+  background:linear-gradient(rgba(10,14,23,.30),rgba(10,14,23,.55)),url('Imagen/fondo.jpg?v=1797903183860') center/cover no-repeat,#0A0E17;
   animation:salirIntro .5s ease 2s forwards;
 }
 @keyframes salirIntro{to{opacity:0;visibility:hidden}}
@@ -202,7 +202,7 @@ body::after{
 <section class="section" id="lExterno" style="display:none"><div class="externo-card"><a id="lExternoBtn" href="#" target="_blank" rel="noopener" class="externo-btn" style="background:linear-gradient(135deg,#6B4FA0,#A0689A)">Visitar </a></div></section>
 <div class="contact-grid" id="lContactos"><div class="contact-item"><div class="cl">🕐 Horario</div><div class="cv">8:00 am a 7:00 pm</div></div><div class="contact-item"><div class="cl">✉️ Correo</div><div class="cv">miguelmayabalam@gmail.com</div></div></div>
 <section class="section"><h2>📍 Encuéntranos</h2><div class="map-card"><iframe loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-88.41515%2C20.616312%2C-88.40315%2C20.628312&layer=mapnik&marker=20.622312%2C-88.40915"></iframe></div><p class="direccion">Tío Manolo, 36, Calle 11, Kaua, Yucatán, 97764, México</p></section>
-<div class="btns-group"><a href="https://www.google.com/maps/dir/?api=1&destination=20.622312,-88.40915" class="btn-link btn-maps" target="_blank">🧭 Cómo llegar</a><button type="button" class="btn-link btn-correo" onclick="correoContacto()">✉️ Escribir por correo</button></div>
+<div class="btns-group"><a href="https://script.google.com/macros/s/AKfycbzrFBrPRMg_aAMe-VijThR09R3kOiyh_Mt6o1oovscXz64fQebKbGfn0X9_NyPOm7_vJA/exec?negocio=neg-0020" class="btn-link btn-catalogo">🛍️ Ver catálogo</a><a href="https://www.google.com/maps/dir/?api=1&destination=20.622312,-88.40915" class="btn-link btn-maps" target="_blank">🧭 Cómo llegar</a><button type="button" class="btn-link btn-correo" onclick="correoContacto()">✉️ Escribir por correo</button></div>
 <section class="qr-section"><img class="qr-img" id="lQrImg" alt="QR" onclick="compartirQR()"><p class="qr-caption"><span onclick="compartirQR()">📱 Escanea para compartir</span></p></section>
 <footer><p class="footer-nombre" id="lFootNombre" style="color:#5BB8D4">⚡ Artesanias maya kaua yucatan</p><p class="footer-slogan" id="lFootSlogan">Desde la manos del artesano a tus manos !!!</p></footer>
 
@@ -547,7 +547,7 @@ function lAjustar(){
 var candado = "abierto";
 var API_CANDADO = 'https://script.google.com/macros/s/AKfycbzC0XThmPutT8VjPMyYiRrvVIREMr3LfHeRIYsFFJ8wT_H-3vmKcaAuqbz337BahBmPeg/exec';
 var ID_NEGOCIO = "NEG-0020";
-var OCULTOS = {"wa":true,"call":true,"fb":true,"cat":true,"tel":true,"wan":true};
+var OCULTOS = {"wa":true,"call":true,"fb":true,"cat":false,"tel":true,"wan":true};
 // ===== CONTADOR DE VISITAS =====
 (function registrarVisita(){
   try{
@@ -950,6 +950,7 @@ d.textContent = 'Artesanias maya kaua yucatan webapp:oye tu !!! para volver a la
   }
 })();
 </script>
+
 <!-- ===== QR CON ORIGEN (pegar antes de </body> en cada landing ya publicada) ===== -->
 <script id="qro-js">
 /* ===== QR CON ORIGEN: 3 toques en el banner -> ¿QR del negocio? Sí / No (QR del traductor) =====
@@ -989,6 +990,7 @@ d.textContent = 'Artesanias maya kaua yucatan webapp:oye tu !!! para volver a la
     '#qroOv button{flex:1 1 90px;min-height:46px;padding:10px;border-radius:12px;border:0;background:#E9E9EE;color:#222;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}' +
     '#qroOv .qro-btns.col button{flex:0 0 auto}' +
     '#qroOv button.qro-pri{background:#111;color:#fff}' +
+     '#qroOv #qroWa{flex:1 1 100%;background:#25D366;color:#073b1c}' +
     '@media print{body.qro-printing>*:not(#qroOv){display:none!important}body.qro-printing{background:#fff!important}body.qro-printing #qroOv{display:flex!important;position:static;background:#fff;padding:0}body.qro-printing #qroOv .qro-card{box-shadow:none;max-width:none;width:100%;padding:0}body.qro-printing #qroOv .qro-btns{display:none!important}body.qro-printing #qroOv h2{font-size:34px}body.qro-printing #qroOv .qro-sub{font-size:18px}body.qro-printing #qroOv img{max-width:15cm}}';
 
   var ov = null;
@@ -1019,6 +1021,7 @@ d.textContent = 'Artesanias maya kaua yucatan webapp:oye tu !!! para volver a la
           '<img id="qroImg" alt="QR">' +
           '<p class="qro-url" id="qroUrl"></p>' +
           '<div class="qro-btns">' +
+                     '<button type="button" id="qroWa" hidden>💬 Compartir por WhatsApp</button>' +
             '<button type="button" class="qro-pri" id="qroImp">🖨️ Imprimir</button>' +
             '<button type="button" id="qroAtras">Atrás</button>' +
             '<button type="button" id="qroX2">Cerrar</button>' +
@@ -1059,10 +1062,12 @@ d.textContent = 'Artesanias maya kaua yucatan webapp:oye tu !!! para volver a la
       u = d.url;
     }
     $('qroNom').textContent = d.nombre;
-    $('qroSub').textContent = traductor ? 'Escanea para traducir esta página' : 'Escanea el QR y haz tu pedido';
+        $('qroSub').textContent = traductor ? 'Escanea para ir al traductor de idiomas a maya, o compártelo por WhatsApp' : 'Escanea el QR y haz tu pedido';
     $('qroUrl').textContent = traductor ? '' : u;
     $('qroUrl').style.display = traductor ? 'none' : '';
     $('qroImg').src = 'https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=10&data=' + encodeURIComponent(u);
+     $('qroWa').hidden = !traductor;
+    $('qroWa').onclick = function(){ window.open('https://wa.me/?text=' + encodeURIComponent('Traductor de idiomas a maya: ' + u), '_blank'); };
     $('qroPreg').hidden = true;
     $('qroQr').hidden = false;
   }
@@ -1093,5 +1098,60 @@ d.textContent = 'Artesanias maya kaua yucatan webapp:oye tu !!! para volver a la
 })();
 </script>
 
-      
+<script id="idioma-js">
+/* ===== IDIOMA: ?lang=xx (llega del traductor o del directorio) ===== */
+(function(){
+  var m = /[?&]lang=([a-zA-Z-]+)/.exec(location.search);
+  var lang = m ? m[1] : '';
+  if (!/^[a-z]{2}(-[A-Z]{2})?$/.test(lang)) return;
+  document.documentElement.lang = lang;
+
+  /* El idioma sigue en los enlaces al directorio y al catálogo */
+  function enlaces(){
+    document.querySelectorAll('#fabDirectorio, #avisoOtros a.ao-si, a.btn-catalogo').forEach(function(a){
+      try {
+        var u = new URL(a.href);
+        if (u.searchParams.get('lang') === lang) return;
+        u.searchParams.set('lang', lang);
+        a.href = u.toString();
+      } catch(e){}
+    });
+  }
+  new MutationObserver(enlaces).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['href']});
+  enlaces();
+  if (lang === 'es') return;
+
+  /* Traducción de los textos visibles (la página está en español) */
+  var OMITIR = 'script,style,select,.splash-nombre,.footer-nombre,.qp-nombre,#qroNom,.qp-url,#qroUrl';
+  var cache = {}, hechos = new WeakMap();
+  function pedir(t){
+    if (!cache[t]) cache[t] = fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=es&tl=' + encodeURIComponent(lang) + '&dt=t&q=' + encodeURIComponent(t))
+      .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(d){ return d[0].map(function(x){ return x[0] || ''; }).join(''); })
+      .catch(function(){ delete cache[t]; return ''; });
+    return cache[t];
+  }
+  function nodo(n){
+    var t = n.nodeValue.trim(), p = n.parentElement;
+    if (!/[a-zA-ZáéíóúñÁÉÍÓÚÑ]/.test(t) || hechos.get(n) === n.nodeValue || !p || p.closest(OMITIR)) return;
+    pedir(t).then(function(r){
+      if (!r || n.nodeValue.trim() !== t) return;
+      var nuevo = n.nodeValue.replace(t, function(){ return r; });
+      hechos.set(n, nuevo);
+      n.nodeValue = nuevo;
+    });
+  }
+  function recorrer(x){
+    if (x.nodeType === 3) return nodo(x);
+    if (x.nodeType !== 1) return;
+    var w = document.createTreeWalker(x, NodeFilter.SHOW_TEXT), n;
+    while ((n = w.nextNode())) nodo(n);
+  }
+  new MutationObserver(function(ms){
+    ms.forEach(function(c){ if (c.type === 'characterData') recorrer(c.target); else c.addedNodes.forEach(recorrer); });
+  }).observe(document.body, {childList:true, subtree:true, characterData:true});
+  recorrer(document.body);
+})();
+</script>
+
 </body></html>
